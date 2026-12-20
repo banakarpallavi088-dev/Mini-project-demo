@@ -1,0 +1,6 @@
+{
+  "name": "Waste to Worth",
+  "description": "Turning Waste into Wealth, Connecting People, Protecting Our Planet. India-wide multilingual circular economy platform for agricultural waste, household recycling, smart AI waste identification, pickup booking, and biomedical waste safety.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

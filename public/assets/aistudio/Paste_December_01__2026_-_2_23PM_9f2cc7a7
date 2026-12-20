@@ -1,0 +1,1442 @@
+# PROJECT NAME: WASTE TO WORTH
+## COMPLETE FULL-STACK ENVIRONMENTAL MANAGEMENT PLATFORM FOR INDIA
+
+Build a complete, modern, responsive, multilingual, AI-powered environmental management web application named:
+
+WASTE TO WORTH
+
+TAGLINE:
+"Turning Waste into Wealth, Connecting People, Protecting Our Planet."
+
+PROJECT VISION:
+
+Waste to Worth is an integrated environmental platform designed to help every Indian citizen reduce waste, recycle materials, reuse unwanted products, sell agricultural waste, find collection services and contribute towards environmental protection.
+
+The application must be usable by people from rural villages to metropolitan cities.
+
+Our target users include:
+
+1. Farmers.
+2. Rural village communities.
+3. Urban households.
+4. Students.
+5. College students.
+6. Working professionals.
+7. Small business owners.
+8. Waste collectors.
+9. Recycling industries.
+10. Agricultural industries.
+11. NGOs.
+12. Healthcare facilities.
+13. Authorised biomedical waste collectors.
+14. Biomedical waste treatment facilities.
+15. Government and environmental organisations.
+
+The website must be easy enough for a farmer who understands only Kannada, Hindi or Telugu, while also providing advanced functionality for educated users, businesses and organisations.
+
+IMPORTANT DEVELOPMENT INSTRUCTIONS:
+
+- Build the application completely from scratch.
+- Do not create only a static UI or landing page.
+- Implement functional frontend and backend.
+- Create a proper database structure.
+- Implement user authentication.
+- Implement role-based access control.
+- Connect all modules to the database.
+- Make all important buttons and forms functional.
+- Use genuine AI integrations where available.
+- Never pretend that simulated data is real.
+- Use realistic demonstration data where necessary.
+- Clearly identify demo records.
+- Do not leave important modules as empty placeholder pages.
+- Do not expose secret API keys in frontend code.
+- Preserve data consistency between modules.
+
+==================================================
+1. TECHNOLOGY STACK AND ARCHITECTURE
+==================================================
+
+Build a modern full-stack application.
+
+FRONTEND:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Modern reusable components.
+- Responsive design.
+- Lucide icons.
+- Accessible UI components.
+
+BACKEND:
+- Node.js.
+- Secure API endpoints.
+- Server-side validation.
+- Authentication middleware.
+- Role-based permissions.
+
+DATABASE:
+Use Firebase or an appropriate Google Cloud database integration.
+
+Support:
+- User records.
+- Marketplace listings.
+- Agricultural waste listings.
+- Pickup bookings.
+- Collection records.
+- AI identification history.
+- Biomedical waste records.
+- Challenges.
+- Rewards.
+- Environmental statistics.
+
+AUTHENTICATION:
+Use Firebase Authentication or an equivalent secure authentication solution.
+
+Support:
+- Email registration.
+- Email login.
+- Password reset.
+- Google login where configured.
+- User profiles.
+- Role selection.
+- Logout.
+- Protected routes.
+
+STORAGE:
+Use Firebase Storage or equivalent secure cloud storage for uploaded photographs and documents.
+
+MAPS:
+Use OpenStreetMap with Leaflet for maps.
+
+AI:
+Use a genuine image classification model or Gemini vision integration through a secure backend.
+
+VOICE:
+Use supported browser speech recognition and text-to-speech services, with suitable fallback integrations.
+
+All services must be connected properly.
+
+If an external service requires configuration, create a clear configuration section and explain what is missing.
+
+==================================================
+2. WEBSITE DESIGN AND BRAND IDENTITY
+==================================================
+
+Create a beautiful, professional environmental website.
+
+BRAND NAME:
+Waste to Worth.
+
+BRAND IDENTITY:
+A green circular economy connecting people, waste and resources.
+
+DESIGN THEME:
+- Forest green.
+- Emerald green.
+- White.
+- Light beige.
+- Soft natural backgrounds.
+
+Use attractive illustrations and realistic photographs related to:
+- Recycling.
+- Agriculture.
+- Rural India.
+- Waste collection.
+- Composting.
+- Upcycling.
+- Environmental protection.
+- Renewable resources.
+
+Design requirements:
+
+- Professional navigation bar.
+- Attractive hero section.
+- Large readable headings.
+- Clear buttons.
+- Modern cards.
+- Consistent icons.
+- Smooth but lightweight animations.
+- Mobile-first responsive layout.
+- Professional footer.
+- Clear success and error notifications.
+- Proper loading indicators.
+- Empty states with helpful instructions.
+
+Avoid excessive animations and complicated layouts.
+
+The website must work on:
+- Smartphones.
+- Tablets.
+- Laptops.
+- Desktop computers.
+
+==================================================
+3. INDIA-WIDE MULTILINGUAL SYSTEM
+==================================================
+
+This is one of the most important features.
+
+Waste to Worth must be designed for users across India.
+
+Initially support these 12 Indian languages:
+
+1. English.
+2. Kannada.
+3. Hindi.
+4. Telugu.
+5. Tamil.
+6. Malayalam.
+7. Marathi.
+8. Bengali.
+9. Gujarati.
+10. Punjabi.
+11. Odia.
+12. Assamese.
+
+Design the language architecture so that all 22 scheduled Indian languages can eventually be supported.
+
+LANGUAGE SELECTION:
+
+On the first visit, display:
+
+"Welcome to Waste to Worth!"
+
+"Choose Your Preferred Language"
+
+Show the language names in their native scripts.
+
+Example:
+
+English
+ಕನ್ನಡ
+हिन्दी
+తెలుగు
+தமிழ்
+മലയാളം
+मराठी
+বাংলা
+ગુજરાતી
+ਪੰਜਾਬੀ
+ଓଡ଼ିଆ
+অসমীয়া
+
+Save the selected language in the user's account.
+
+Allow language switching at any time.
+
+TRANSLATION REQUIREMENTS:
+
+Translate the complete application, including:
+
+- Home page.
+- Navigation.
+- Buttons.
+- Marketplace.
+- Agricultural marketplace.
+- Pickup forms.
+- Reuse tutorials.
+- Biomedical waste educational content.
+- Dashboard.
+- Notifications.
+- Validation messages.
+- Error messages.
+- AI assistant responses.
+- Voice instructions.
+- Admin interface.
+
+Use a proper internationalisation system with separate translation resources.
+
+Do not translate only the homepage.
+
+Do not display broken or overlapping regional language text.
+
+Use appropriate Unicode fonts and test Kannada, Hindi, Telugu and Tamil rendering.
+
+For medical, safety and legal content, use reviewed translations rather than relying blindly on machine translation.
+
+==================================================
+4. SIMPLE MODE AND ADVANCED MODE
+==================================================
+
+Create two different interface experiences.
+
+A. SIMPLE MODE
+
+Designed for:
+- Farmers.
+- Village users.
+- Elderly people.
+- People with limited education.
+- Beginners.
+
+Features:
+
+- Large buttons.
+- Large readable text.
+- Picture-based navigation.
+- Simple language.
+- Voice guidance.
+- Minimal typing.
+- Clear instructions.
+- Step-by-step forms.
+- Easy navigation.
+- Large touch areas.
+
+Simple Mode homepage must show six major actions:
+
+1. Sell My Waste.
+2. Book Waste Pickup.
+3. Find Reuse Ideas.
+4. Identify My Waste.
+5. Find Nearby Buyers.
+6. My Green Contribution.
+
+B. ADVANCED MODE
+
+Designed for:
+- Students.
+- Businesses.
+- NGOs.
+- Recycling industries.
+- Healthcare organisations.
+- Professional users.
+
+Features:
+
+- Advanced filters.
+- Detailed dashboards.
+- Reports.
+- Charts.
+- Marketplace management.
+- Analytics.
+- Transaction history.
+- Collection statistics.
+- Environmental impact reports.
+
+Users must be able to switch between Simple Mode and Advanced Mode anytime.
+
+Both modes must use the same account and database.
+
+==================================================
+5. HOME PAGE
+==================================================
+
+Create a powerful homepage introducing Waste to Worth.
+
+HERO HEADING:
+
+"Your Waste. Your Worth. Our Greener Future."
+
+SUBHEADING:
+
+"Turn everyday waste and agricultural waste into valuable resources. Connect with buyers, discover reuse ideas, find collection services and make a difference."
+
+Buttons:
+
+- Start Your Green Journey.
+- Identify Your Waste.
+- Explore Marketplace.
+
+Display major sections:
+
+A. What is Waste to Worth?
+
+B. How It Works.
+
+C. Waste Management Categories.
+
+D. Agricultural Waste Solutions.
+
+E. Biomedical Waste Management.
+
+F. Reuse and Upcycling Ideas.
+
+G. Community Challenges.
+
+H. Environmental Impact.
+
+I. Our Mission.
+
+Display statistics such as:
+- Registered users.
+- Waste collected.
+- Items reused.
+- Farmers connected.
+- Completed green activities.
+
+Only show genuine database statistics or clearly labelled demo statistics.
+
+==================================================
+6. AI-POWERED SMART WASTE IDENTIFICATION
+==================================================
+
+Create a dedicated AI Waste Identification module.
+
+Users must be able to:
+
+- Upload photographs.
+- Capture photographs using a camera.
+- Drag and drop images.
+- Preview uploaded images.
+- Analyse images.
+- View classification results.
+
+Support these categories:
+
+1. Plastic.
+2. Paper.
+3. Cardboard.
+4. Glass.
+5. Metal.
+6. Organic waste.
+7. E-waste.
+8. Textile waste.
+9. Construction waste.
+10. Agricultural waste.
+11. Biomedical waste.
+12. Hazardous household waste.
+
+EXAMPLE:
+
+When a user uploads a plastic water bottle, the system should identify:
+
+Object: Plastic water bottle.
+
+Likely material: PET plastic.
+
+Category: Plastic waste.
+
+Waste type: Dry recyclable waste.
+
+Recommended action:
+Empty, rinse and dry the bottle, then send it to an appropriate collection point.
+
+RESULT PAGE:
+
+Display:
+
+- Uploaded image.
+- Identified object.
+- Waste category.
+- Likely material.
+- Confidence score.
+- Segregation instructions.
+- Reuse possibilities.
+- Recycling recommendations.
+- Safe disposal instructions.
+- Relevant website actions.
+
+AI REQUIREMENTS:
+
+Use an actual image classification model or configured Gemini vision API.
+
+Do not hardcode random classifications.
+
+Do not display fake confidence percentages.
+
+If the model is not configured, show DEMO MODE clearly.
+
+LOW CONFIDENCE:
+Ask the user to upload a clearer photograph or select a category manually.
+
+Add:
+- Correct Prediction option.
+- Identification history.
+- User feedback.
+- Database storage.
+
+Connect the result to relevant modules.
+
+Examples:
+
+Plastic → Plastic recycling marketplace and centres.
+
+Organic → Composting tutorials.
+
+Agricultural → Agricultural waste marketplace.
+
+E-waste → Authorised e-waste centres.
+
+Biomedical → Biomedical waste safety information.
+
+==================================================
+7. GENERAL WASTE MARKETPLACE
+==================================================
+
+Build a complete waste exchange marketplace.
+
+OBJECTIVE:
+
+Allow people to sell, donate, exchange or request reusable materials instead of throwing them away.
+
+Support:
+
+- Old books.
+- Clothes.
+- Furniture.
+- Household items.
+- Plastic materials.
+- Paper.
+- Cardboard.
+- Glass.
+- Metal.
+- Reusable electronic products.
+
+USER FEATURES:
+
+- Create listings.
+- Upload photographs.
+- Enter item name.
+- Select category.
+- Add description.
+- Enter quantity.
+- Select condition.
+- Enter price or choose free donation.
+- Enter location.
+- Publish listing.
+- Edit listing.
+- Delete own listing.
+- View requests.
+- Accept or reject requests.
+- Track exchange status.
+- View transaction history.
+
+BUYER FEATURES:
+
+- Search items.
+- Filter categories.
+- Filter by location.
+- View product details.
+- Request items.
+- Contact sellers.
+- Track requests.
+
+Add a proper marketplace dashboard.
+
+Seed at least 12 clearly labelled demonstration listings.
+
+Do not allow hazardous or contaminated biomedical waste to enter the public marketplace.
+
+==================================================
+8. AGRICULTURAL WASTE MARKETPLACE
+==================================================
+
+This is a major module.
+
+OBJECTIVE:
+
+Connect farmers who have agricultural waste with buyers, industries and processing businesses that can use these materials.
+
+Support agricultural waste such as:
+
+- Rice husk.
+- Rice straw.
+- Wheat straw.
+- Coconut husk.
+- Coconut shells.
+- Sugarcane bagasse.
+- Banana stems.
+- Banana leaves.
+- Corn cobs.
+- Groundnut shells.
+- Dry leaves.
+- Crop residues.
+- Animal manure.
+- Other agricultural byproducts.
+
+FARMER FEATURES:
+
+- Farmer registration.
+- Farm location.
+- Waste photographs.
+- Waste category.
+- Available quantity.
+- Measurement units.
+- Expected price.
+- Material condition.
+- Moisture information where relevant.
+- Description.
+- Publish listing.
+- Manage listings.
+- View buyer requests.
+
+BUYER FEATURES:
+
+- Search agricultural waste.
+- Filter by state and district.
+- Filter by material.
+- Filter by price.
+- Filter by quantity.
+- Request materials.
+- Contact farmers.
+- Track orders.
+- View purchase history.
+
+Support measurement units:
+
+- Kilograms.
+- Quintals.
+- Tonnes.
+- Bags.
+
+Provide clear unit conversions.
+
+Add demonstration listings from different agricultural categories.
+
+Use Indian Rupees.
+
+Provide a simple interface suitable for farmers.
+
+==================================================
+9. AGRICULTURAL WASTE REUSE AND UPCYCLING
+==================================================
+
+Create a complete educational module.
+
+OBJECTIVE:
+
+Teach farmers and rural communities how to convert agricultural waste into useful products.
+
+Include tutorials for:
+
+1. Rice straw into mushroom cultivation substrate.
+2. Coconut husk into coir products.
+3. Banana stems into natural fibre.
+4. Sugarcane bagasse into paper products.
+5. Dry leaves into compost.
+6. Animal manure into organic fertiliser.
+7. Groundnut shells into biomass products.
+8. Corn cobs into biochar.
+9. Crop residues into mulch.
+10. Agricultural residues into biomass briquettes.
+11. Coconut shells into useful decorative products.
+12. Crop residues into suitable soil improvement products.
+
+Each tutorial must contain:
+
+- Product photograph.
+- Waste material required.
+- Tools required.
+- Preparation method.
+- Step-by-step procedure.
+- Difficulty level.
+- Estimated time.
+- Approximate cost where reliable.
+- Possible uses.
+- Safety instructions.
+- Environmental benefits.
+
+Add:
+
+"What Can I Make From My Waste?"
+
+Users select their waste material and receive relevant suggestions.
+
+Include search and filters.
+
+Allow users to:
+
+- Save favourites.
+- Start projects.
+- Mark projects completed.
+- Track completed projects.
+
+Do not recommend unsafe or environmentally inappropriate practices.
+
+Do not recommend open burning of crop residues.
+
+==================================================
+10. AGRICULTURAL WASTE PICKUP AND COLLECTION
+==================================================
+
+Build a complete agricultural waste collection system.
+
+FARMER WORKFLOW:
+
+1. Login.
+2. Select Book Agricultural Waste Pickup.
+3. Choose agricultural waste category.
+4. Enter quantity.
+5. Upload photographs.
+6. Enter farm address.
+7. Select village, district and state.
+8. Share optional GPS location.
+9. Select preferred date.
+10. Submit booking.
+11. Receive booking ID.
+12. Track collection.
+
+COLLECTOR WORKFLOW:
+
+- Collector registration.
+- View available requests.
+- Filter by location.
+- Filter by waste category.
+- Accept requests.
+- Assign vehicle.
+- Update collection status.
+- Record actual quantity collected.
+- Upload collection proof.
+- Complete booking.
+
+BOOKING STATUSES:
+
+- Pending.
+- Accepted.
+- Vehicle Assigned.
+- On the Way.
+- Collected.
+- Completed.
+- Cancelled.
+
+Allow farmers to view collection history.
+
+Allow administrators to monitor collection operations.
+
+==================================================
+11. HOUSEHOLD WASTE PICKUP
+==================================================
+
+Build a separate ordinary waste collection system.
+
+Users can request collection for:
+
+- Plastic.
+- Paper.
+- Glass.
+- Metal.
+- Organic waste.
+- Reusable household materials.
+- Other permitted non-hazardous waste.
+
+Booking fields:
+
+- Waste type.
+- Quantity.
+- Photograph.
+- Address.
+- PIN code.
+- Date.
+- Preferred time.
+- Contact details.
+
+Include collector assignment, tracking, collection confirmation and booking history.
+
+Keep ordinary waste pickup completely separate from biomedical waste collection.
+
+==================================================
+12. REUSE IDEAS FOR HOUSEHOLDS
+==================================================
+
+Create a visual educational section.
+
+Include:
+
+- Plastic bottles into plant pots.
+- Old clothes into shopping bags.
+- Cardboard into organisers.
+- Glass jars into storage containers.
+- Newspaper into paper bags.
+- Kitchen waste into compost.
+- Old furniture restoration.
+- Waste paper into handmade paper.
+
+Every tutorial must contain:
+
+- Realistic photographs.
+- Materials required.
+- Tools required.
+- Steps.
+- Estimated time.
+- Difficulty.
+- Safety instructions.
+- Environmental benefits.
+
+Support all selected languages.
+
+==================================================
+13. BIOMEDICAL WASTE MANAGEMENT
+==================================================
+
+This is a separate professional module.
+
+Build it according to applicable Indian Biomedical Waste Management Rules, 2016, as amended, and relevant CPCB/SPCB guidance.
+
+IMPORTANT:
+
+Ordinary citizens must not be encouraged to handle or recycle contaminated medical waste.
+
+Create role-based access for:
+
+1. Healthcare facilities.
+2. Authorised biomedical waste collectors.
+3. Authorised treatment facilities.
+4. Administrators.
+
+GENERAL PUBLIC:
+
+Provide educational information and safety instructions.
+
+HEALTHCARE FACILITY FEATURES:
+
+- Facility registration.
+- Facility profile.
+- Waste generation records.
+- Waste categories.
+- Quantity.
+- Generation date.
+- Department.
+- Container ID.
+- Responsible officer.
+- Collection requests.
+- Tracking history.
+
+FOUR COLOUR-CODED CATEGORIES:
+
+Yellow:
+Specified anatomical, soiled, pharmaceutical and other applicable waste.
+
+Red:
+Specified contaminated recyclable plastic waste.
+
+White translucent:
+Waste sharps including applicable metal sharps.
+
+Blue:
+Specified glassware and metallic implants.
+
+COLLECTOR FEATURES:
+
+- View authorised collection requests.
+- Accept collection.
+- Generate collection acknowledgement.
+- Record collected quantity.
+- Track container IDs.
+- Record transfer details.
+
+TREATMENT FACILITY FEATURES:
+
+- Receive waste.
+- Confirm receipt.
+- Record treatment process.
+- Record treatment completion.
+- Maintain treatment records.
+- Generate reports.
+
+ADMIN FEATURES:
+
+- Manage registered facilities.
+- Manage authorised collectors.
+- Manage treatment facilities.
+- Review records.
+- Maintain audit logs.
+
+SAFETY REQUIREMENTS:
+
+- Never place biomedical waste in the public marketplace.
+- Never mix biomedical waste with agricultural or household waste.
+- Do not recommend public handling of sharps or contaminated materials.
+- Do not assign legal waste categories based only on image recognition.
+- Verify authorisations before permitting professional operations.
+- Clearly label demonstration accounts and simulated authorisations.
+- Follow applicable rules and professional procedures.
+
+==================================================
+14. RECYCLING CENTRE FINDER
+==================================================
+
+Create a map-based recycling centre finder.
+
+Use OpenStreetMap and Leaflet.
+
+Allow users to search by:
+
+- State.
+- District.
+- City.
+- Village.
+- PIN code.
+- Waste category.
+
+Centre categories:
+
+- Plastic recycling.
+- Paper recycling.
+- Glass recycling.
+- Metal recycling.
+- E-waste collection.
+- Composting.
+- Donation centres.
+- Agricultural processing facilities.
+- Authorised biomedical waste treatment facilities.
+
+Display:
+
+- Centre name.
+- Address.
+- Waste categories accepted.
+- Contact details.
+- Opening hours when verified.
+- Directions.
+
+Allow map view and list view.
+
+Do not fabricate actual facility details.
+
+Use clearly labelled demo locations when real facility data is unavailable.
+
+==================================================
+15. COMMUNITY CHALLENGES
+==================================================
+
+Create a community participation module.
+
+Challenges:
+
+1. Plastic-Free Week.
+2. Recycle 5 kg of Waste.
+3. Donate 10 Books.
+4. One Household, One Compost Bin.
+5. Clean Your Neighbourhood.
+6. E-waste Awareness Week.
+7. Old Clothes Donation Drive.
+8. Save Paper Challenge.
+9. Agricultural Waste Reuse Challenge.
+10. Village Cleanliness Campaign.
+
+Features:
+
+- View challenges.
+- Join challenge.
+- Track progress.
+- Upload evidence.
+- Admin verification.
+- Award points.
+- Leaderboards.
+- Community statistics.
+
+Allow competitions between:
+
+- Schools.
+- Colleges.
+- Villages.
+- Apartments.
+- Organisations.
+
+Only verified activities should earn confirmed rewards.
+
+==================================================
+16. MY GREEN CONTRIBUTION DASHBOARD
+==================================================
+
+Build a personalised environmental dashboard.
+
+Display:
+
+- Total waste recycled.
+- Total items reused.
+- Total items donated.
+- Organic waste composted.
+- Agricultural waste recovered.
+- Agricultural waste sold.
+- Completed collection bookings.
+- Completed reuse projects.
+- Challenges joined.
+- Verified green points.
+- Achievement badges.
+
+Add:
+
+- Monthly charts.
+- Category-wise charts.
+- Contribution history.
+- Personal milestones.
+- Community comparison.
+
+Create achievement badges:
+
+- Green Beginner.
+- Recycling Champion.
+- Eco Warrior.
+- Agricultural Hero.
+- Zero Waste Hero.
+
+Create a shareable feature called:
+
+MY GREEN CONTRIBUTION STORY.
+
+Example:
+
+"I joined Waste to Worth. I recycled 15 kg of waste, donated 5 books, reused 3 old items and completed 2 community challenges."
+
+Use only actual verified contribution records.
+
+ENVIRONMENTAL IMPACT:
+
+Estimate waste diverted from disposal and other environmental benefits using documented material-specific conversion factors.
+
+Clearly explain assumptions and uncertainties.
+
+Do not claim exact carbon savings without suitable supporting methodology.
+
+==================================================
+17. WASTE TO WORTH MITRA – MULTILINGUAL AI ASSISTANT
+==================================================
+
+Create a friendly assistant called:
+
+WASTE TO WORTH MITRA.
+
+It must be available throughout the website.
+
+Its purpose is to help people understand and manage their waste.
+
+Support questions such as:
+
+- What can I do with coconut husk?
+- Where can I sell rice straw?
+- How can I make compost?
+- Where can I recycle plastic?
+- How do I book waste pickup?
+- Where can I dispose of old batteries?
+- How should medical waste be handled?
+- How can I find nearby recycling facilities?
+
+It must understand regional language questions.
+
+It must provide simple responses.
+
+It must suggest relevant application modules.
+
+It must provide voice responses.
+
+It must use actual application records when searching for buyers, collection services and centres.
+
+Never invent available services or nearby businesses.
+
+For medical and hazardous waste questions, provide cautious, safety-focused guidance.
+
+==================================================
+18. VOICE ASSISTANT AND SPEECH SUPPORT
+==================================================
+
+Add a microphone button throughout the application.
+
+Allow users to:
+
+- Speak questions.
+- Search using voice.
+- Ask for agricultural reuse suggestions.
+- Find buyers.
+- Navigate modules.
+- Understand waste categories.
+- Hear instructions.
+
+Example Kannada query:
+
+"ನನ್ನ ಬಳಿ 50 ಕೆಜಿ ತೆಂಗಿನ ನಾರು ಇದೆ. ಇದನ್ನು ಎಲ್ಲಿ ಮಾರಬಹುದು?"
+
+Example Hindi query:
+
+"मेरे पास पुराने प्लास्टिक की बोतलें हैं। मैं उनका क्या कर सकता हूं?"
+
+The application should:
+
+1. Recognise the spoken language.
+2. Convert speech into text.
+3. Understand the request.
+4. Generate a response.
+5. Display the response in the selected language.
+6. Read the response aloud if requested.
+
+Use browser speech recognition when supported and an appropriate alternative when available.
+
+Do not claim support for a language until it has been tested.
+
+Allow users to correct speech recognition errors.
+
+Require confirmation before any booking, transaction or important submission.
+
+==================================================
+19. LOW-INTERNET AND RURAL ACCESSIBILITY
+==================================================
+
+This is mandatory because the application is designed for rural India.
+
+Optimise for:
+
+- Low-speed mobile internet.
+- Affordable smartphones.
+- Older devices.
+- Intermittent connectivity.
+- Small screens.
+
+Implement:
+
+- Image compression.
+- Lazy loading.
+- Lightweight pages.
+- Minimal animation.
+- Caching of static educational content.
+- Responsive layouts.
+- Clear loading states.
+- Network error messages.
+- Offline access to previously loaded educational information where practical.
+
+Do not pretend that online bookings, marketplace operations or AI analysis work offline.
+
+Allow manual location selection when GPS is unavailable.
+
+==================================================
+20. LOCATION AND INDIAN REGIONAL SUPPORT
+==================================================
+
+Support Indian addresses:
+
+- State.
+- District.
+- Taluk or Tehsil.
+- Village.
+- Town.
+- PIN code.
+
+Allow optional GPS location.
+
+Never force location permission.
+
+Allow manual address entry.
+
+Use:
+
+- Indian Rupees.
+- Indian date formats.
+- Indian measurement units.
+- Kilograms.
+- Quintals.
+- Tonnes.
+
+Provide state and district selection.
+
+==================================================
+21. USER ROLES AND PERMISSIONS
+==================================================
+
+Create the following user roles:
+
+1. General citizen.
+2. Farmer.
+3. Buyer.
+4. Waste collector.
+5. Agricultural collector.
+6. Recycling business.
+7. NGO.
+8. Healthcare facility.
+9. Biomedical waste collector.
+10. Treatment facility.
+11. Administrator.
+
+Each role must have an appropriate dashboard.
+
+Use secure role-based permissions.
+
+Users must not access other users' private records.
+
+Ordinary users must not access restricted biomedical waste management operations.
+
+==================================================
+22. ADMINISTRATOR DASHBOARD
+==================================================
+
+Build a complete admin dashboard.
+
+Admin features:
+
+- User management.
+- Farmer management.
+- Marketplace management.
+- Listing moderation.
+- Pickup management.
+- Collector management.
+- Agricultural waste management.
+- Challenge management.
+- Reward verification.
+- Biomedical waste facility management.
+- Reports.
+- Environmental statistics.
+- Feedback management.
+- Complaint management.
+- Audit logs.
+
+Add charts for:
+
+- Registered users.
+- Waste categories.
+- Agricultural waste listings.
+- Completed pickups.
+- Reuse projects.
+- Community participation.
+- Verified contributions.
+
+==================================================
+23. DATABASE DESIGN
+==================================================
+
+Create a properly structured database.
+
+Include tables or collections for:
+
+1. Users.
+2. User profiles.
+3. User preferences.
+4. Marketplace listings.
+5. Marketplace requests.
+6. Transactions.
+7. Agricultural listings.
+8. Agricultural orders.
+9. Pickup bookings.
+10. Collector profiles.
+11. Collection records.
+12. Reuse tutorials.
+13. Completed reuse projects.
+14. AI identification history.
+15. Identification feedback.
+16. Recycling centres.
+17. Challenges.
+18. Challenge participation.
+19. Evidence submissions.
+20. Rewards.
+21. Environmental contributions.
+22. Healthcare facilities.
+23. Biomedical waste records.
+24. Biomedical collection records.
+25. Treatment records.
+26. Notifications.
+27. Complaints.
+28. Audit logs.
+
+Use unique IDs and timestamps.
+
+Create proper database relationships.
+
+Implement validation and security rules.
+
+Store image references securely.
+
+Do not expose confidential user information.
+
+==================================================
+24. SECURITY AND PRIVACY
+==================================================
+
+Implement:
+
+- Secure authentication.
+- Role-based access control.
+- Database access rules.
+- Secure file uploads.
+- Input validation.
+- API validation.
+- Rate limiting where appropriate.
+- Error handling.
+- Protection against unauthorised data access.
+
+Do not expose API keys in frontend code.
+
+Do not share private addresses publicly without consent.
+
+Ask permission before accessing GPS.
+
+Allow users to manage their account and personal information.
+
+==================================================
+25. NOTIFICATIONS
+==================================================
+
+Create an in-app notification system.
+
+Notify users about:
+
+- Marketplace requests.
+- Accepted orders.
+- Pickup confirmation.
+- Collector assignment.
+- Collection completion.
+- Challenge updates.
+- Reward verification.
+- Account activities.
+
+Support translated notifications.
+
+Use email or other notification services only when configured.
+
+==================================================
+26. FEEDBACK AND CUSTOMER SATISFACTION
+==================================================
+
+Add a feedback system.
+
+Users should be able to:
+
+- Rate collection services.
+- Report incorrect AI identification.
+- Report marketplace problems.
+- Submit complaints.
+- Suggest new features.
+- Rate reuse tutorials.
+- Contact support.
+
+Allow administrators to review and respond.
+
+==================================================
+27. DEMONSTRATION DATA
+==================================================
+
+Populate the website with realistic sample data.
+
+Include:
+
+- At least 12 household marketplace listings.
+- At least 12 agricultural waste listings.
+- At least 12 reuse tutorials.
+- At least 10 community challenges.
+- At least 8 recycling centre demonstration records.
+- At least 5 pickup requests.
+- Sample contribution records.
+- Sample biomedical waste records.
+- Sample user accounts for different roles.
+
+Clearly label demonstration records.
+
+Never mix demonstration transactions with genuine user transactions.
+
+Provide an admin-controlled way to reset demonstration data.
+
+==================================================
+28. COMPLETE WORKFLOW TESTING
+==================================================
+
+Test the following end-to-end scenarios.
+
+TEST 1: NEW USER
+
+Register an account, select Kannada, log in and verify that the application uses Kannada throughout.
+
+TEST 2: FARMER
+
+Register as a farmer, list 100 kg of rice straw and view the listing.
+
+TEST 3: BUYER
+
+Register as a buyer, search for rice straw and submit a purchase request.
+
+TEST 4: AGRICULTURAL PICKUP
+
+Book coconut husk collection and complete the workflow using a collector account.
+
+TEST 5: REUSE
+
+Open a coconut husk reuse tutorial, start a project and mark it completed.
+
+TEST 6: AI IDENTIFICATION
+
+Upload plastic, paper, organic and electronic waste photographs and verify actual classification.
+
+TEST 7: HOUSEHOLD MARKETPLACE
+
+Create a reusable book listing and request it using another account.
+
+TEST 8: COMMUNITY CHALLENGE
+
+Join a challenge, submit evidence and verify participation through an admin account.
+
+TEST 9: BIOMEDICAL WASTE
+
+Create a biomedical waste record through a healthcare account, assign an authorised collector and record treatment completion through an authorised treatment facility.
+
+TEST 10: GREEN DASHBOARD
+
+Verify that completed and approved activities update the user's contribution dashboard.
+
+TEST 11: VOICE ASSISTANT
+
+Test Kannada, Hindi, Telugu and English voice queries.
+
+TEST 12: SIMPLE MODE
+
+Verify that a person unfamiliar with technology can navigate the application.
+
+TEST 13: MOBILE
+
+Test the application on small-screen devices.
+
+TEST 14: LOW INTERNET
+
+Test loading behaviour and previously cached educational content under limited connectivity.
+
+==================================================
+29. FINAL QUALITY REQUIREMENTS
+==================================================
+
+The final application must:
+
+- Be a complete full-stack application.
+- Have professional UI.
+- Have working navigation.
+- Have secure login.
+- Have functional forms.
+- Have database persistence.
+- Have role-based dashboards.
+- Have genuine AI integration where configured.
+- Have multilingual support.
+- Have voice assistance.
+- Have agricultural waste management.
+- Have household waste management.
+- Have biomedical waste management.
+- Have working marketplace workflows.
+- Have working pickup workflows.
+- Have working community challenges.
+- Have environmental contribution tracking.
+- Work on mobile and desktop.
+
+Do not simply generate attractive static pages.
+
+Do not use fake success notifications.
+
+Do not claim an action is completed unless it has been successfully saved.
+
+Do not claim AI predictions are genuine when using simulated results.
+
+Do not claim collection facilities are available unless verified data exists.
+
+==================================================
+30. FINAL DEVELOPMENT REPORT
+==================================================
+
+After building the application, provide a development report.
+
+The report must explain:
+
+1. All completed modules.
+2. Frontend architecture.
+3. Backend architecture.
+4. Database structure.
+5. Authentication implementation.
+6. AI integration.
+7. Supported languages.
+8. Voice capabilities.
+9. Map integration.
+10. Biomedical waste safety implementation.
+11. Tested workflows.
+12. External API configuration required.
+13. Features running in demonstration mode.
+14. Remaining limitations.
+
+Build the application in a maintainable way so additional Indian languages, states, districts, users and services can be added in the future.
+
+FINAL PROJECT VISION:
+
+WASTE TO WORTH
+
+"Every Language. Every Village. Every Person. One Greener India."
+
+Make this a platform that an ordinary farmer, student, housewife, business owner and healthcare organisation can all use to contribute towards a cleaner and more sustainable India.
